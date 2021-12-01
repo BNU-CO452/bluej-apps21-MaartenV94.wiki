@@ -100,8 +100,14 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+
+1. Add product feature/ This would be useful when adding more items to their company stock list / This only allows the user to upload one item at a time.
+
+2. Remove product feature/ This would give the user the option to remove items they do not wish to sell anymore or that have discontinued /The user can only remove one item at a time, this would be a very slow process.
+
+3. Low stock feature/ This could help indicate the user how many items are left to buy and could indicate when to buy more stock/ This only lets the user know once the method is called upon, not automatically.
+
+4. Re-stock products feature/ This gives the user the option to re-stock products that are low in stock/ It doesn't automatically work and the user had to manually enter each item that needs re-stocking. 
+
+5. Search products feature/ This allows a lot more flexibility with the user interface when the user can search by name and id the item they are looking for/ the user is required to know the exact item they are after and doesn't let the user browse through a catalogue.
+
