@@ -84,9 +84,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 01 | Print products | "print" | 10 Products printed | 10 products printed | Print displays all my current stock |
 | 02 | Quit App | "quit" | Application ends | Application ends | Quit stops the app from running |
 | 03 | Add Product | "add", new ID and name | Product added | Product added | Add allows me to add more stock with a new name and id |
-| 04 | Add Product | "add", existing ID | Error Message |  | |
+| 04 | Add Product | "add", existing ID | Error Message | Error message | Does not let me add a product that does not exist |
 | 05 | Remove Product | "remove", existing ID | Product Removed | Product removed | Remove gets rid of a specific item via id |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
+| 06 | Remove Product | "remove", non-existing ID | Error Message | Error message | Does not let me remove a product that does not exist |
 | 07 | Buy Product | "buy", id = 101, amount = 4 | Stock increased by 4 | Stock increased by 4 | Buy allows me to add more stock to a specific item|
 | 08 | Sell Product | "sell", id = 101, amount = 4 | Stock decreased by 4 | Stock decreased by 4 | Sell gets rid of a certain amount of stock via id |
 | 09 | Search Products | "search", name = "Apple" | Products that match "Apple" | Products that match "Apple" | Search finds products by name |
