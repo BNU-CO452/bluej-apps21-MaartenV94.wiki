@@ -91,7 +91,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 08 | Sell Product | "sell", id = 101, amount = 4 | Stock decreased by 4 | Stock decreased by 4 | Sell gets rid of a certain amount of stock via id |
 | 09 | Search Products | "search", name = "Apple" | Products that match "Apple" | Products that match "Apple" | Search finds products by name |
 | 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | List of low stock | Low stock displays all products that are below a certain amount in the stock list |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | Not yet coded | not yet coded |
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | Not yet coded | Not yet coded |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
